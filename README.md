@@ -186,17 +186,15 @@ product-sales-data-analysis-powerbi/
 ├── data/
 │   └── Financial_Sample.xlsx
 │
-├── screenshots/
-│   ├── Dashboard Overview.png
-│   ├── Sum of Profit by Country and Segment.png
-│   ├── Sum of Profit by Month.png
-│   ├── Sum of Profit by Product.png
-│   ├── Sum of Profit by Year and Quarter.png
-│   ├── Sum of Profit by Country.png
-│   └── Sum of Profit by Segment.png
-│
-└── docs/
-    └── dax-measures.md
+└── screenshots/
+    ├── Dashboard Overview.png
+    ├── Sum of Profit by Country and Segment.png
+    ├── Sum of Profit by Month.png
+    ├── Sum of Profit by Product.png
+    ├── Sum of Profit by Year and Quarter.png
+    ├── Sum of Profit by Country.png
+    └── Sum of Profit by Segment.png
+
 ```
 
 ---
