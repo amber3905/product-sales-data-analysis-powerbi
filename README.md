@@ -15,7 +15,7 @@ The dashboard was created using Power BI, Power Query, and DAX.
 
 ## Dashboard Preview
 
-<img width="100%" alt="Dashboard Overview" src="screenshots/dashboard-overview.png">
+<img width="100%" alt="Dashboard Overview" src="screenshots/Dashboard Overview.png">
 
 ---
 
@@ -66,7 +66,7 @@ The dataset contains:
 
 Visualizations included:
 - Monthly profit trend line chart
-- Year-over-year profit analysis
+- Yearly and Quarterly profit analysis
 - Seasonal profitability insights
 
 ### 2. Product Profitability Analysis
@@ -114,8 +114,8 @@ Treemap visualization showing:
 ### Monthly Profit Trend
 Tracks monthly fluctuations in profitability to identify seasonality and growth patterns.
 
-### Yearly Profit Trend
-Compares yearly financial performance and business growth.
+### Yearly and Quarterly Profit Trend
+Compares yearly and quarterly financial performance and business growth.
 
 ### Profit by Product
 Highlights top-performing and low-performing products.
@@ -187,13 +187,13 @@ product-sales-data-analysis-powerbi/
 │   └── Financial_Sample.xlsx
 │
 ├── screenshots/
-│   ├── dashboard-overview.png
-│   ├── monthly-profit-trend.png
-│   ├── yearly-profit-trend.png
-│   ├── product-profit-analysis.png
-│   ├── country-segment-analysis.png
-│   ├── global-profit-map.png
-│   └── segment-treemap.png
+│   ├── Dashboard Overview.png
+│   ├── Sum of Profit by Country and Segment.png
+│   ├── Sum of Profit by Month.png
+│   ├── Sum of Profit by Product.png
+│   ├── Sum of Profit by Year and Quarter.png
+│   ├── Sum of Profit by Country.png
+│   └── Sum of Profit by Segment.png
 │
 └── docs/
     └── dax-measures.md
